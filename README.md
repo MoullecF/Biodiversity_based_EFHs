@@ -31,8 +31,8 @@ The main results are available through the [interactive map](https://moullecf.gi
 - **Hurdle prediction stack**: Spatio-temporal raster stack available on Zenodo [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24540937.svg)](https://doi.org/10.5281/zenodo.24540937). Use [Scripts_R/Download_zenodo_spatiotemporal.R](Scripts_R/Download_zenodo_spatiotemporal.R) to place `r_stack_Hurdle_0.05_0_1000_19992021.Rdata` into [Outputs/Spatio_temporal_prediction/](Outputs/Spatio_temporal_prediction); download this file before running scripts that depend on the hurdle stack (e.g., [Scripts_R/6-Emerging Hotspot Analysis.r](Scripts_R/6-Emerging%20Hotspot%20Analysis.r), [Scripts_R/Figure_2.r](Scripts_R/Figure_2.r), [Scripts_R/Figure_3_4.r](Scripts_R/Figure_3_4.r), [Scripts_R/Figure_5_6.r](Scripts_R/Figure_5_6.r)).
 
 ## Outputs ![outputs](https://img.shields.io/badge/-outputs-5d4037?style=flat-square)
-- Posterior samples and means for presence/absence and abundance: [Outputs/Presence_Absence_posteriors/](Outputs/Presence_Absence_posteriors), [Outputs/Abundance_posteriors/](Outputs/Abundance_posteriors), [Outputs/Presence_Absence_mean_posterior/](Outputs/Presence_Absence_mean_posterior), [Outputs/Abundance_mean_posterior/](Outputs/Abundance_mean_posterior). Full posterior outputs are several hundred GB and not hosted on Zenodo; they can be requested from [AUTHOR_NAME].
-- Hurdle predictions (combined): [Outputs/Hurdle_prediction/](Outputs/Hurdle_prediction). These combined hurdle outputs are large and not mirrored on Zenodo; contact [AUTHOR_NAME] if you need access.
+- Posterior samples and means for presence/absence and abundance: [Outputs/Presence_Absence_posteriors/](Outputs/Presence_Absence_posteriors), [Outputs/Abundance_posteriors/](Outputs/Abundance_posteriors), [Outputs/Presence_Absence_mean_posterior/](Outputs/Presence_Absence_mean_posterior), [Outputs/Abundance_mean_posterior/](Outputs/Abundance_mean_posterior). Full posterior outputs are several hundred GB and not hosted on Zenodo; they can be requested from [Fabien Moullec].
+- Hurdle predictions (combined): [Outputs/Hurdle_prediction/](Outputs/Hurdle_prediction). These combined hurdle outputs are large and not mirrored on Zenodo; contact [Fabien Moullec] if you need access.
 - Spatio-temporal hurdle stack: [Outputs/Spatio_temporal_prediction/](Outputs/Spatio_temporal_prediction). Source data are hosted on Zenodo (see the hurdle prediction stack entry above).
 - EHSA results: [Outputs/EHSA/](Outputs/EHSA) (RDS/CSV outputs, GeoPackage exports and an interactive GIS viewer `EHSA_GIS_viewer.html`).
 - Collinearity screening results: [Outputs/Collinearity/](Outputs/Collinearity).
@@ -107,9 +107,9 @@ If `zenodor` is absent, it is pulled via `remotes::install_github("FRBCesab/zeno
 
 ## Citation ![cite](https://img.shields.io/badge/-cite-4e342e?style=flat-square)
 If you use this code or data, please cite:
-- **Dataset**: [AUTHOR_NAME] (2026). *Community-based Essential Fish Habitats in Mediterranean Sea* (Version V1.0.0). Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24540937.svg)](https://doi.org/10.5281/zenodo.24540937)
-- **Code**: This GitHub repository (XXXXX/Biodiversity_based_EFHs, main branch).
-- **Associated publication**: XXXXXXXX.
+- **Dataset**: Moullec Fabien (2026). *Community-based Essential Fish Habitats in Mediterranean Sea* (Version V1.0.0). Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24540937.svg)](https://doi.org/10.5281/zenodo.24540937)
+- **Code**: This GitHub repository (MoullecF/Biodiversity_based_EFHs, main branch).
+- **Associated publication**: Moullec et al. (in press) Congruent life stage hotspots identify essential fish habitats to fill biodiversity conservation gaps. Diversity and Distributions
 
 ## License ![license](https://img.shields.io/badge/-license-263238?style=flat-square)
 This project is released under the GNU General Public License v3.0. See [LICENSE](LICENSE) for details.
